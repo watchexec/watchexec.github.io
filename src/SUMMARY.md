@@ -13,6 +13,9 @@
 - [Downloads](./downloads/index.md)
   - [Watchexec](./downloads/watchexec/index.md)
     
+    - [Watchexec 2.10.0](./downloads/watchexec/2.10.0/index.md)
+    - [Watchexec 2.9.1](./downloads/watchexec/2.9.1/index.md)
+    - [Watchexec 2.9.0](./downloads/watchexec/2.9.0/index.md)
     - [Watchexec 2.8.0](./downloads/watchexec/2.8.0/index.md)
     - [Watchexec 2.7.4](./downloads/watchexec/2.7.4/index.md)
     - [Watchexec 2.7.3](./downloads/watchexec/2.7.3/index.md)
